@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tienda El Diamante</title>
+  <link rel="stylesheet" href="diseño pagina.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">Tienda <span class="diamond">El Diamante</span></h1>
+      <nav class="nav">
+        <a href="#home">Inicio</a>
+        <a href="#about">Acerca de</a>
+        <a href="#products">Productos</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h2>Alimentos frescos, de calidad y al mejor precio</h2>
+        <p>En <strong>Tienda El Diamante</strong> encontrarás frutas, verduras, lácteos y productos esenciales seleccionados diariamente.</p>
+        <a class="cta" href="#products">Ver productos</a>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h3>Acerca de Tienda El Diamante</h3>
+      <p><strong>Tienda El Diamante</strong> es una tienda local dedicada a ofrecer productos frescos y accesibles. Nuestro compromiso es brindar lo mejor a cada familia.</p>
+      <p class="credits">Sitio desarrollado como proyecto académico. Autor: Brian Delgado</p>
+    </section>
+
+    <section id="products" class="products container">
+      <h3>Productos destacados</h3>
+      <div class="grid">
+
+     
+        <article class="product-card">
+          <div class="media">
+            <img src="manzana.jpg" class="product-img" alt="Manzanas Rojas">
+          </div>
+          <h4>Manzanas Rojas</h4>
+          <p class="price">$3.500 / lb</p>
+          <p class="desc">Frutas frescas y seleccionadas cada día.</p>
+          <div class="extra">Disponibilidad: Alta • Origen: Local</div>
+        </article>
+
+       
+        <article class="product-card">
+          <div class="media">
+            <img src="leche.jpg" class="product-img" alt="Leche Entera">
+          </div>
+          <h4>Leche Entera</h4>
+          <p class="price">$4.800</p>
+          <p class="desc">Lácteo fresco, ideal para la familia.</p>
+          <div class="extra">Formato: 1L • Caducidad: 7 días</div>
+        </article>
+
+    
+        <article class="product-card">
+          <div class="media">
+            <img src="huevos.jpg" class="product-img" alt="Huevos">
+          </div>
+          <h4>Huevos Campesinos</h4>
+          <p class="price">$14.000 / doc</p>
+          <p class="desc">Directo de granja, alta calidad.</p>
+          <div class="extra">Tamaño: M-L • Origen: Regional</div>
+        </article>
+
+       
+        <article class="product-card">
+          <div class="media">
+            <img src="pan.jpg" class="product-img" alt="Pan Integral">
+          </div>
+          <h4>Pan Integral</h4>
+          <p class="price">$5.000</p>
+          <p class="desc">Saludable, ideal para desayunos.</p>
+          <div class="extra">Frescura: Diaria • Peso: 450g</div>
+        </article>
+
+      
+        <article class="product-card">
+          <div class="media">
+            <img src="arroz premium.jpg" class="product-img" alt="Arroz Premium">
+          </div>
+          <h4>Arroz Premium 1kg</h4>
+          <p class="price">$6.200</p>
+          <p class="desc">Grano blanco seleccionado, suave y rendidor.</p>
+          <div class="extra">Origen: Nacional • Presentación: 1kg</div>
+        </article>
+
+       
+        <article class="product-card">
+          <div class="media">
+            <img src="pechuga.jpg" class="product-img" alt="Pechuga de Pollo">
+          </div>
+          <h4>Pechuga de Pollo Fresca</h4>
+          <p class="price">$12.500 / lb</p>
+          <p class="desc">Producto fresco y de excelente calidad.</p>
+          <div class="extra">Corte: Filete • Refrigerado</div>
+        </article>
+
+      </div>
+      <p class="note">Pasa el cursor sobre un producto para más detalles.</p>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h3>Contacto</h3>
+      <p>¿Deseas más información o hacer un pedido? Escríbenos.</p>
+
+      <form id="contactForm">
+        <label>Nombre
+          <input type="text" id="name" required>
+        </label>
+
+        <label>Correo electrónico
+          <input type="email" id="email" required>
+        </label>
+
+        <label>Mensaje
+          <textarea id="message" required></textarea>
+        </label>
+
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+
+      <p id="formMessage" class="form-message"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Tienda El Diamante | Desarrollado por Brian Delgado | correo: brian.delgadoc@pca.edu.co</p>
+    </div>
+  </footer>
+
+  <script src="java.js"></script>
+</body>
+</html>
